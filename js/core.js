@@ -6,6 +6,8 @@
  */
 (function () {
   'use strict';
+  /* 스크립트가 동작하면 질문 입력창(.needjs)을 보이고 대체 안내(.nojs)를 숨긴다 */
+  document.documentElement.classList.add('js');
   var C = window.MJG_CONFIG || {};
   var MJG = window.MJG = { data: null, ver: 0, verified: false, source: '', views: {}, installEvt: null, pending: null };
 
